@@ -1,0 +1,6 @@
+{
+  "name": "Capablanca Chess Fundamentals",
+  "description": "Interactive chess study and training app covering all 6 chapters and 14 master games of José Raúl Capablanca's Chess Fundamentals with original annotations, quizzes, and live Stockfish analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

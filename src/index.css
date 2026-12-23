@@ -1,0 +1,80 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-serif: "Source Serif 4", Georgia, serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+
+  --color-parchment: #f5efe3;
+  --color-vellum: #fcf9f2;
+  --color-linen: #ece3d2;
+  --color-ink: #221b15;
+  --color-sepia: #625445;
+  --color-rule: #ddd2be;
+  --color-walnut: #8a6242;
+  --color-walnut-deep: #6b492f;
+  --color-maple: #ead8ba;
+  --color-oxblood: #7b2d26;
+  --color-oxblood-dark: #5f211c;
+  --color-brass: #a67c2e;
+  --color-forest: #2f5d50;
+}
+
+:root {
+  color-scheme: light;
+}
+
+html,
+body {
+  background-color: #f5efe3;
+  color: #221b15;
+  font-family: "Source Serif 4", Georgia, serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.font-display {
+  font-family: "Cormorant Garamond", Georgia, serif;
+}
+
+.font-body {
+  font-family: "Source Serif 4", Georgia, serif;
+}
+
+.font-notation {
+  font-family: "IBM Plex Mono", ui-monospace, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+/* Subtle vintage paper scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cfc2ab;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #b5a58a;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
